@@ -76,6 +76,10 @@ prefix = "bs"
 filename = "binary_search.rs"
 
 [[rust.entries]]
+prefix = "rlc"
+filename = "rlc.rs"
+
+[[rust.entries]]
 prefix = "mint"
 filename = "MInt.rs"
 

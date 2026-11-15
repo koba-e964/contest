@@ -1,6 +1,8 @@
 // Ported from ACL.
 // Computes \sum_{i = 0}^{n - 1} floor((a * i + b) / m).
-// Verified by: https://atcoder.jp/contests/arc111/submissions/23877969
+// Verified by:
+// - https://atcoder.jp/contests/arc111/submissions/23877969
+// - https://atcoder.jp/contests/abc443/submissions/79989749
 fn floor_sum(n: i64, m: i64, a: i64, b: i64) -> i64 {
     fn internal(n: i64, m: i64, mut a: i64, mut b: i64, mut acc: i64) -> i64 {
         if a < 0 {

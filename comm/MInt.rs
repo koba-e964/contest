@@ -108,6 +108,6 @@ macro_rules! define_mod {
         impl mod_int::Mod for $struct_name { fn m() -> i64 { $modulo } }
     }
 }
-const MOD: i64 = 1_000_000_007;
+const MOD: i64 = 998_244_353;
 define_mod!(P, MOD);
 type MInt = mod_int::ModInt<P>;
